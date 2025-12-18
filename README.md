@@ -7,3 +7,6 @@ A very basic tool I wrote which lets you:
 
 This is only a very basic tool which I wrote for a university coursework, please feel free to do with
 as you wish.
+
+## Using the tool
+You can import the `CSV` class, but it's also designed to be used as a CLI with `python3 csv-tool.py`.
